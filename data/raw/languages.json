@@ -1,5 +1,14 @@
 {
   "per_repo": {
+    "BlueTalk": {
+      "Dart": 1163722,
+      "HTML": 113405,
+      "Kotlin": 57199,
+      "Python": 18848,
+      "Shell": 12929,
+      "Java": 3246,
+      "CSS": 510
+    },
     "LimitCodev": {
       "Python": 80783,
       "JavaScript": 5146
@@ -13,15 +22,6 @@
     },
     "bluetalk-beta": {
       "HTML": 70193
-    },
-    "BlueTalk": {
-      "Dart": 1163722,
-      "HTML": 113405,
-      "Kotlin": 57199,
-      "Python": 18848,
-      "Shell": 12929,
-      "Java": 3246,
-      "CSS": 510
     },
     "LimitCodev.github.io": {
       "TypeScript": 244903,
