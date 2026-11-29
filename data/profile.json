@@ -9,8 +9,8 @@
     "location": "Callao, Peru",
     "timezone": "UTC-5",
     "period": "2024 - 2028",
-    "summary": "I build data pipelines and real-time monitoring systems, and I harden the infrastructure they run on.",
-    "currently": "BlueTalk, an offline AAC app for autistic children (finalist, Jump Chile 2026)."
+    "summary": "Software developer at InfinitIA, an AI startup. I build data pipelines and real-time monitoring systems, and I harden the infrastructure they run on.",
+    "currently": "CTO of BlueTalk, an offline AAC app for autistic children (finalist, Jump Chile 2026)."
   },
   "terminal": {
     "_about": "What the banner's fastfetch prints. Real values from this machine, minus anything identifying it (no host model, IP or kernel build).",
@@ -21,7 +21,7 @@
     "shell": "bash",
     "editor": "neovim",
     "stack": "Python · TypeScript · FastAPI · Flutter",
-    "now": "VigiaCallao, real-time video analytics"
+    "now": "BlueTalk (CTO), offline AAC app"
   },
   "contact": {
     "primary_label": "LinkedIn",
@@ -42,19 +42,33 @@
   ],
   "projects": [
     {
-      "name": "Chica del Clima",
-      "subtitle": "NASA Space Apps Challenge 2025",
-      "repo": "LimitCodev/2025_NASA_Space_Apps_Challenge",
-      "role": "Backend, team of 4",
-      "summary": "Air-quality dashboard that turns three official data sources into a risk score for people who are exposed to pollution.",
+      "name": "BlueTalk",
+      "subtitle": "Finalist (top 10 of 100+ teams), Jump Chile 2026",
+      "repo": "LimitCodev/BlueTalk",
+      "role": "CTO, team of 5",
+      "summary": "Augmentative and alternative communication (AAC) app for autistic children: picture symbols, communication support and parental controls. Works fully offline, with no accounts.",
       "facts": [
-        "3 APIs ingested and normalised (NASA TEMPO, OpenAQ, Open-Meteo)",
-        "Tropospheric NO2, PM2.5 and AQI with 24 h forecasts",
-        "Vulnerability scoring for at-risk groups by zone"
+        "Android app in Flutter/Dart that works 100% offline",
+        "435 automated tests and a clean flutter analyze",
+        "Rust API and CDN delivery on AWS"
       ],
-      "stack": ["FastAPI", "JavaScript", "HTML", "CSS"],
-      "outcome": "Galactic Problem Solver certificate, NASA Space Apps Challenge (Oct 2025)",
-      "certificate": "https://drive.google.com/file/d/1L6f8nJNxbonqMQjJrEAU1bTJpitkozWK/view?usp=sharing"
+      "stack": ["Flutter", "Dart", "Rust", "AWS"],
+      "outcome": "Only team from Peru among the 10 finalists, Centro de Innovación UC Anacleto Angelini (Nov 2026). Public beta: https://bluetalk-beta.vercel.app"
+    },
+    {
+      "name": "Detective del Perú",
+      "subtitle": "Global Nominee, NASA Space Apps Challenge 2026",
+      "repo": "unac-team-challenges/nasa-challenge-backend",
+      "role": "NASA data pipeline, team of 4",
+      "summary": "Climate trends for each region of Peru, built on NASA satellite data and served by a read-only API.",
+      "facts": [
+        "Python pipeline for NASA POWER, GPM IMERG and MODIS NDVI across Peru's 25 regions",
+        "Trend tests (Mann-Kendall, Sen's slope) with Benjamini-Hochberg correction",
+        "Rain and vegetation grids served by a Rust (Axum) API"
+      ],
+      "stack": ["Python", "Rust", "NASA POWER", "GPM IMERG"],
+      "outcome": "Nominated for global judging by the local event at Universidad Continental (Nov 2026). Galactic Problem Solver certificate",
+      "certificate": "https://drive.google.com/file/d/1v3pJnYQ9tnZe4jGnVTnXzSLfXxreu0ho/view"
     },
     {
       "name": "VigiaCallao",
@@ -70,6 +84,21 @@
       "stack": ["Python", "Dart", "YOLOv26", "Flask"],
       "outcome": "Certificate of recognition from the Science, Innovation and Technology Committee (CCIT), Congress of the Republic of Peru (Jul 2026)",
       "certificate": "https://drive.google.com/file/d/1hcyT9XxvSF03BhdMRCb-vInzagWpYaax/view?usp=sharing"
+    },
+    {
+      "name": "Chica del Clima",
+      "subtitle": "NASA Space Apps Challenge 2025",
+      "repo": "LimitCodev/2025_NASA_Space_Apps_Challenge",
+      "role": "Backend, team of 4",
+      "summary": "Air-quality dashboard that turns three official data sources into a risk score for people who are exposed to pollution.",
+      "facts": [
+        "3 APIs ingested and normalised (NASA TEMPO, OpenAQ, Open-Meteo)",
+        "Tropospheric NO2, PM2.5 and AQI with 24 h forecasts",
+        "Vulnerability scoring for at-risk groups by zone"
+      ],
+      "stack": ["FastAPI", "JavaScript", "HTML", "CSS"],
+      "outcome": "Galactic Problem Solver certificate, NASA Space Apps Challenge (Oct 2025)",
+      "certificate": "https://drive.google.com/file/d/1L6f8nJNxbonqMQjJrEAU1bTJpitkozWK/view?usp=sharing"
     }
   ],
   "achievements": [
@@ -78,8 +107,7 @@
     { "title": "Galactic Problem Solver", "issuer": "NASA Space Apps Challenge", "date": "Oct 2025" },
     { "title": "Finalist, Reto Callao Tech", "issuer": "Congress of the Republic of Peru (CCIT)", "date": "Jul 2026" },
     { "title": "Participant, Torneo Peruano de Programacion", "issuer": "UPC", "date": "Jul 2025" },
-    { "title": "PMBOK 8th edition, foundational training", "issuer": "CIP", "date": "2026" },
-    { "title": "Data Analytics specialisation", "issuer": "Netzun", "date": "2025" }
+    { "title": "PMBOK 8th edition, foundational training", "issuer": "CIP", "date": "2026" }
   ],
   "education": {
     "degree": "Systems Engineering",
