@@ -1,5 +1,49 @@
 {
   "per_repo": {
+    "MachineLearning_Page": {
+      "HTML": 6540,
+      "CSS": 2861,
+      "JavaScript": 344
+    },
+    "GOLER-": {
+      "PHP": 179491,
+      "CSS": 157829,
+      "JavaScript": 52333,
+      "Hack": 735
+    },
+    "UNACedula": {
+      "JavaScript": 63620,
+      "HTML": 43601,
+      "CSS": 36686,
+      "Dockerfile": 173
+    },
+    "LimitCodev": {
+      "Python": 80783,
+      "JavaScript": 5146
+    },
+    "VigiaCallao": {
+      "Dart": 104971,
+      "Python": 35427,
+      "C++": 25179,
+      "CMake": 19744,
+      "Swift": 2036,
+      "HTML": 1529,
+      "C": 1488,
+      "Kotlin": 126,
+      "Objective-C": 38
+    },
+    "LimitCodev.github.io": {
+      "TypeScript": 247761,
+      "CSS": 7334,
+      "HTML": 4272,
+      "JavaScript": 460
+    },
+    "pipeline-datafest-2026": {
+      "Python": 41032
+    },
+    "lukia": {
+      "HTML": 6459
+    },
     "BlueTalk": {
       "Dart": 1163722,
       "HTML": 113405,
@@ -9,25 +53,12 @@
       "Java": 3246,
       "CSS": 510
     },
-    "LimitCodev": {
-      "Python": 80783,
-      "JavaScript": 5146
-    },
-    "lukia": {
-      "HTML": 6459
-    },
     "bluetalk-ruleta": {
       "HTML": 95559,
       "JavaScript": 11768
     },
     "bluetalk-beta": {
       "HTML": 70193
-    },
-    "LimitCodev.github.io": {
-      "TypeScript": 244903,
-      "CSS": 7334,
-      "HTML": 498,
-      "JavaScript": 460
     },
     "CINEsesitasVerlas": {
       "PHP": 43680,
@@ -41,9 +72,6 @@
       "CSS": 19870,
       "Hack": 360
     },
-    "pipeline-datafest-2026": {
-      "Python": 41032
-    },
     "mimesa-app": {
       "JavaScript": 14070,
       "HTML": 9177,
@@ -53,34 +81,6 @@
       "CSS": 8594,
       "JavaScript": 8026,
       "HTML": 2056
-    },
-    "GOLER-": {
-      "PHP": 179491,
-      "CSS": 157829,
-      "JavaScript": 52333,
-      "Hack": 735
-    },
-    "VigiaCallao": {
-      "Dart": 104971,
-      "Python": 35427,
-      "C++": 25179,
-      "CMake": 19744,
-      "Swift": 2036,
-      "HTML": 1529,
-      "C": 1488,
-      "Kotlin": 126,
-      "Objective-C": 38
-    },
-    "UNACedula": {
-      "JavaScript": 63576,
-      "HTML": 43601,
-      "CSS": 36686,
-      "Dockerfile": 173
-    },
-    "MachineLearning_Page": {
-      "HTML": 6540,
-      "CSS": 2861,
-      "JavaScript": 344
     },
     "Mimo-Project-1": {
       "TypeScript": 183184,
@@ -103,12 +103,12 @@
   },
   "totals": {
     "Dart": 1268693,
-    "TypeScript": 428087,
-    "HTML": 385231,
+    "TypeScript": 430945,
+    "HTML": 389005,
     "CSS": 333952,
     "Python": 280317,
     "PHP": 279390,
-    "JavaScript": 256520,
+    "JavaScript": 256564,
     "Kotlin": 57325,
     "C++": 25179,
     "CMake": 19744,
