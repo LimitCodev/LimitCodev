@@ -10,7 +10,7 @@
     "timezone": "UTC-5",
     "period": "2024 - 2028",
     "summary": "I build data pipelines and real-time monitoring systems, and I harden the infrastructure they run on.",
-    "currently": "Real-time video analytics for the Port of Callao (VigiaCallao)."
+    "currently": "BlueTalk, an offline AAC app for autistic children (finalist, Jump Chile 2026)."
   },
   "terminal": {
     "_about": "What the banner's fastfetch prints. Real values from this machine, minus anything identifying it (no host model, IP or kernel build).",
@@ -25,7 +25,7 @@
   },
   "contact": {
     "primary_label": "LinkedIn",
-    "primary_url": "https://www.linkedin.com/in/ynocencio-alex-342862332/"
+    "primary_url": "https://www.linkedin.com/in/alex-ynocencio"
   },
   "social": [
     { "label": "Portfolio", "url": "https://limitcodev.github.io/" },
@@ -33,12 +33,12 @@
     { "label": "HackerRank", "url": "https://www.hackerrank.com/profile/callirgos_josue1" }
   ],
   "stack": [
-    { "group": "Languages", "items": ["Python", "TypeScript", "JavaScript", "SQL", "Dart", "C++", "PHP"] },
+    { "group": "Languages", "items": ["Python", "TypeScript", "JavaScript", "SQL", "Rust", "Dart", "C++", "PHP"] },
     { "group": "Web and mobile", "items": ["FastAPI", "Flask", "React", "Flutter", "Tailwind CSS"] },
     { "group": "Data and analytics", "items": ["PostgreSQL", "BigQuery", "Power BI", "Power Query", "Excel"] },
     { "group": "AI and vision", "items": ["YOLOv26", "NumPy", "NASA TEMPO", "OpenAQ"] },
     { "group": "Embedded and IoT", "items": ["ESP32", "MicroPython", "Arduino"] },
-    { "group": "Platform and security", "items": ["Azure", "GCP", "Docker", "Kubernetes", "AppArmor", "Linux"] }
+    { "group": "Platform and security", "items": ["AWS", "Azure", "GCP", "Docker", "Kubernetes", "AppArmor", "Linux"] }
   ],
   "projects": [
     {
@@ -73,6 +73,8 @@
     }
   ],
   "achievements": [
+    { "title": "Finalist (top 10 of 100+ teams), Jump Chile 2026", "issuer": "Centro de Innovación UC Anacleto Angelini", "date": "Nov 2026" },
+    { "title": "Global Nominee, NASA Space Apps Challenge 2026", "issuer": "NASA Space Apps Challenge, local event at Universidad Continental", "date": "Nov 2026" },
     { "title": "Galactic Problem Solver", "issuer": "NASA Space Apps Challenge", "date": "Oct 2025" },
     { "title": "Finalist, Reto Callao Tech", "issuer": "Congress of the Republic of Peru (CCIT)", "date": "Jul 2026" },
     { "title": "Participant, Torneo Peruano de Programacion", "issuer": "UPC", "date": "Jul 2025" },
@@ -87,7 +89,7 @@
   },
   "badges": [
     { "alt": "Arch Linux", "url": "https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white" },
-    { "alt": "NASA Space Apps 2025: Galactic Problem Solver certificate", "url": "https://img.shields.io/badge/NASA_Space_Apps-2025-0B3D91?style=flat-square&logo=nasa&logoColor=white", "project": "Chica del Clima" },
+    { "alt": "Jump Chile 2026: finalist, top 10 of 100+ teams", "url": "https://img.shields.io/badge/Jump_Chile_2026-Top_10_finalist-0550AE?style=flat-square" },
     { "alt": "Congress of the Republic of Peru: Reto Callao Tech 2026 certificate", "url": "https://img.shields.io/badge/Congress_of_Peru-Reto_Callao_Tech_2026-0550AE?style=flat-square", "project": "VigiaCallao" }
   ],
   "counter": {
