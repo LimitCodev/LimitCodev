@@ -67,7 +67,7 @@
         "Rain and vegetation grids served by a Rust (Axum) API"
       ],
       "stack": ["Python", "Rust", "NASA POWER", "GPM IMERG"],
-      "outcome": "Nominated for global judging by the local event at Universidad Continental (Nov 2026). Galactic Problem Solver certificate",
+      "outcome": "Nominated for global judging by the local event at Universidad Continental (Nov 2026). Galactic Problem Solver certificate. Live demo: https://detective-peru.vercel.app",
       "certificate": "https://drive.google.com/file/d/1v3pJnYQ9tnZe4jGnVTnXzSLfXxreu0ho/view"
     },
     {

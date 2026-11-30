@@ -43,7 +43,7 @@ Climate trends for each region of Peru, built on NASA satellite data and served 
 
 `Python` `Rust` `NASA POWER` `GPM IMERG`
 
-**Outcome:** Nominated for global judging by the local event at Universidad Continental (Nov 2026). Galactic Problem Solver certificate
+**Outcome:** Nominated for global judging by the local event at Universidad Continental (Nov 2026). Galactic Problem Solver certificate. Live demo: https://detective-peru.vercel.app
 
 <a href="https://drive.google.com/file/d/1v3pJnYQ9tnZe4jGnVTnXzSLfXxreu0ho/view"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/verified-dark.svg"><img src="assets/verified-light.svg" height="28" alt="Verified: open the Detective del Perú certificate"></picture></a>
 
