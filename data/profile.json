@@ -20,7 +20,7 @@
     "wm": "i3",
     "shell": "bash",
     "editor": "neovim",
-    "stack": "Python · TypeScript · FastAPI · Flutter",
+    "stack": "Python · TypeScript · Rust · FastAPI",
     "now": "BlueTalk (CTO), offline AAC app"
   },
   "contact": {
@@ -34,11 +34,11 @@
   ],
   "stack": [
     { "group": "Languages", "items": ["Python", "TypeScript", "JavaScript", "SQL", "Rust", "Dart", "C++", "PHP"] },
-    { "group": "Web and mobile", "items": ["FastAPI", "Flask", "React", "Flutter", "Tailwind CSS"] },
-    { "group": "Data and analytics", "items": ["PostgreSQL", "BigQuery", "Power BI", "Power Query", "Excel"] },
-    { "group": "AI and vision", "items": ["YOLOv26", "NumPy", "NASA TEMPO", "OpenAQ"] },
+    { "group": "Web and mobile", "items": ["FastAPI", "Flask", "Axum", "React", "Flutter", "Tailwind CSS"] },
+    { "group": "Data and analytics", "items": ["PostgreSQL", "MySQL", "BigQuery", "Power BI"] },
+    { "group": "AI and vision", "items": ["YOLOv26", "LightGBM", "NumPy", "LLMs"] },
     { "group": "Embedded and IoT", "items": ["ESP32", "MicroPython", "Arduino"] },
-    { "group": "Platform and security", "items": ["AWS", "Azure", "GCP", "Docker", "Kubernetes", "AppArmor", "Linux"] }
+    { "group": "Cloud and DevOps", "items": ["AWS", "Terraform", "GitHub Actions", "Podman", "Docker", "Vercel", "Linux"] }
   ],
   "projects": [
     {
