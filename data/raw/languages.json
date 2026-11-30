@@ -1,5 +1,54 @@
 {
   "per_repo": {
+    "LimitCodev.github.io": {
+      "TypeScript": 264769,
+      "TeX": 37265,
+      "CSS": 7334,
+      "HTML": 5135,
+      "Shell": 1292,
+      "JavaScript": 460
+    },
+    "EncuentraME": {
+      "PHP": 59532,
+      "JavaScript": 24531,
+      "CSS": 19870,
+      "Hack": 360
+    },
+    "LimitCodev": {
+      "Python": 80926,
+      "JavaScript": 5146
+    },
+    "UNACedula": {
+      "JavaScript": 67022,
+      "HTML": 43601,
+      "CSS": 36686,
+      "Dockerfile": 173
+    },
+    "2025_NASA_Space_Apps_Challenge": {
+      "JavaScript": 24756,
+      "Python": 20202,
+      "CSS": 8414,
+      "HTML": 5459
+    },
+    "HACK-CIS_UNI_2025-IEEE_CIS_UNI": {
+      "Python": 84025,
+      "CSS": 45262,
+      "JavaScript": 39588,
+      "HTML": 29376,
+      "Dockerfile": 1119
+    },
+    "pipeline-datafest-2026": {
+      "Python": 41032
+    },
+    "Mimo-Project-1": {
+      "TypeScript": 183184,
+      "CSS": 25954,
+      "HTML": 1379
+    },
+    "lukia": {
+      "PLpgSQL": 16160,
+      "HTML": 6459
+    },
     "MachineLearning_Page": {
       "HTML": 6540,
       "CSS": 2861,
@@ -11,16 +60,6 @@
       "JavaScript": 52333,
       "Hack": 735
     },
-    "UNACedula": {
-      "JavaScript": 63620,
-      "HTML": 43601,
-      "CSS": 36686,
-      "Dockerfile": 173
-    },
-    "LimitCodev": {
-      "Python": 80783,
-      "JavaScript": 5146
-    },
     "VigiaCallao": {
       "Dart": 104971,
       "Python": 35427,
@@ -31,18 +70,6 @@
       "C": 1488,
       "Kotlin": 126,
       "Objective-C": 38
-    },
-    "LimitCodev.github.io": {
-      "TypeScript": 247761,
-      "CSS": 7334,
-      "HTML": 4272,
-      "JavaScript": 460
-    },
-    "pipeline-datafest-2026": {
-      "Python": 41032
-    },
-    "lukia": {
-      "HTML": 6459
     },
     "BlueTalk": {
       "Dart": 1163722,
@@ -66,12 +93,6 @@
       "JavaScript": 11922,
       "Hack": 369
     },
-    "EncuentraME": {
-      "PHP": 56219,
-      "JavaScript": 24531,
-      "CSS": 19870,
-      "Hack": 360
-    },
     "mimesa-app": {
       "JavaScript": 14070,
       "HTML": 9177,
@@ -81,38 +102,22 @@
       "CSS": 8594,
       "JavaScript": 8026,
       "HTML": 2056
-    },
-    "Mimo-Project-1": {
-      "TypeScript": 183184,
-      "CSS": 25954,
-      "HTML": 1379
-    },
-    "HACK-CIS_UNI_2025-IEEE_CIS_UNI": {
-      "Python": 84025,
-      "CSS": 45262,
-      "JavaScript": 39588,
-      "HTML": 29376,
-      "Dockerfile": 1119
-    },
-    "2025_NASA_Space_Apps_Challenge": {
-      "JavaScript": 24756,
-      "Python": 20202,
-      "CSS": 8414,
-      "HTML": 5459
     }
   },
   "totals": {
     "Dart": 1268693,
-    "TypeScript": 430945,
-    "HTML": 389005,
+    "TypeScript": 447953,
+    "HTML": 389868,
     "CSS": 333952,
-    "Python": 280317,
-    "PHP": 279390,
-    "JavaScript": 256564,
+    "PHP": 282703,
+    "Python": 280460,
+    "JavaScript": 259966,
     "Kotlin": 57325,
+    "TeX": 37265,
     "C++": 25179,
     "CMake": 19744,
-    "Shell": 12929,
+    "PLpgSQL": 16160,
+    "Shell": 14221,
     "Java": 3246,
     "Swift": 2036,
     "C": 1488,
