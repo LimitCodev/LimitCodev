@@ -29,6 +29,8 @@ SLUGS = {
     "YOLOv26": "ultralytics", "ESP32": "espressif", "MicroPython": "micropython",
     "Arduino": "arduino", "GCP": "googlecloud", "Docker": "docker",
     "Kubernetes": "kubernetes", "Linux": "linux", "Arch Linux": "archlinux",
+    "Rust": "rust", "Terraform": "terraform", "GitHub Actions": "githubactions",
+    "Podman": "podman", "Vercel": "vercel", "MySQL": "mysql",
 }
 
 
