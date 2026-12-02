@@ -1,5 +1,9 @@
 {
   "per_repo": {
+    "LimitCodev": {
+      "Python": 80926,
+      "JavaScript": 5146
+    },
     "LimitCodev.github.io": {
       "TypeScript": 264769,
       "TeX": 37265,
@@ -13,10 +17,6 @@
       "JavaScript": 24531,
       "CSS": 19870,
       "Hack": 360
-    },
-    "LimitCodev": {
-      "Python": 80926,
-      "JavaScript": 5146
     },
     "UNACedula": {
       "JavaScript": 67022,
