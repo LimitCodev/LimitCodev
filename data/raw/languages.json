@@ -1,9 +1,5 @@
 {
   "per_repo": {
-    "LimitCodev": {
-      "Python": 80926,
-      "JavaScript": 5146
-    },
     "LimitCodev.github.io": {
       "TypeScript": 264769,
       "TeX": 37265,
@@ -11,6 +7,10 @@
       "HTML": 5135,
       "Shell": 1292,
       "JavaScript": 460
+    },
+    "LimitCodev": {
+      "Python": 80926,
+      "JavaScript": 5146
     },
     "EncuentraME": {
       "PHP": 59532,
