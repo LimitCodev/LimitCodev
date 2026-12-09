@@ -1,5 +1,14 @@
 {
   "per_repo": {
+    "BlueTalk": {
+      "Dart": 1163722,
+      "HTML": 113405,
+      "Kotlin": 57199,
+      "Python": 18848,
+      "Shell": 12929,
+      "Java": 3246,
+      "CSS": 510
+    },
     "LimitCodev": {
       "Python": 80926,
       "JavaScript": 5146
@@ -70,15 +79,6 @@
       "C": 1488,
       "Kotlin": 126,
       "Objective-C": 38
-    },
-    "BlueTalk": {
-      "Dart": 1163722,
-      "HTML": 113405,
-      "Kotlin": 57199,
-      "Python": 18848,
-      "Shell": 12929,
-      "Java": 3246,
-      "CSS": 510
     },
     "bluetalk-ruleta": {
       "HTML": 95559,
