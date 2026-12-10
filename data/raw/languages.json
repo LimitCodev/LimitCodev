@@ -1,5 +1,10 @@
 {
   "per_repo": {
+    "Mimo-Project-1": {
+      "TypeScript": 183184,
+      "CSS": 25954,
+      "HTML": 1379
+    },
     "BlueTalk": {
       "Dart": 1163722,
       "HTML": 113405,
@@ -48,11 +53,6 @@
     },
     "pipeline-datafest-2026": {
       "Python": 41032
-    },
-    "Mimo-Project-1": {
-      "TypeScript": 183184,
-      "CSS": 25954,
-      "HTML": 1379
     },
     "lukia": {
       "PLpgSQL": 16160,
