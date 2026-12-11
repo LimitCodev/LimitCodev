@@ -1,5 +1,9 @@
 {
   "per_repo": {
+    "LimitCodev": {
+      "Python": 80926,
+      "JavaScript": 5146
+    },
     "Mimo-Project-1": {
       "TypeScript": 183184,
       "CSS": 25954,
@@ -13,10 +17,6 @@
       "Shell": 12929,
       "Java": 3246,
       "CSS": 510
-    },
-    "LimitCodev": {
-      "Python": 80926,
-      "JavaScript": 5146
     },
     "LimitCodev.github.io": {
       "TypeScript": 264769,
