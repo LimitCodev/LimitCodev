@@ -1,13 +1,13 @@
 {
   "per_repo": {
+    "LimitCodev": {
+      "Python": 80926,
+      "JavaScript": 5146
+    },
     "Mimo-Project-1": {
       "TypeScript": 183184,
       "CSS": 25954,
       "HTML": 1379
-    },
-    "LimitCodev": {
-      "Python": 80926,
-      "JavaScript": 5146
     },
     "BlueTalk": {
       "Dart": 1163722,
