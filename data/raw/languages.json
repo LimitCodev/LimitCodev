@@ -1,5 +1,12 @@
 {
   "per_repo": {
+    "lanza": {
+      "Rust": 161878,
+      "Shell": 16987,
+      "C": 7378,
+      "Python": 3011,
+      "Dockerfile": 1142
+    },
     "LimitCodev": {
       "Python": 80926,
       "JavaScript": 5146
@@ -109,20 +116,21 @@
     "TypeScript": 447953,
     "HTML": 389868,
     "CSS": 333952,
+    "Python": 283471,
     "PHP": 282703,
-    "Python": 280460,
     "JavaScript": 259966,
+    "Rust": 161878,
     "Kotlin": 57325,
     "TeX": 37265,
+    "Shell": 31208,
     "C++": 25179,
     "CMake": 19744,
     "PLpgSQL": 16160,
-    "Shell": 14221,
+    "C": 8866,
     "Java": 3246,
+    "Dockerfile": 2434,
     "Swift": 2036,
-    "C": 1488,
     "Hack": 1464,
-    "Dockerfile": 1292,
     "Objective-C": 38
   }
 }
