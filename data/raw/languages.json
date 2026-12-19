@@ -1,15 +1,15 @@
 {
   "per_repo": {
+    "LimitCodev": {
+      "Python": 80926,
+      "JavaScript": 5146
+    },
     "lanza": {
       "Rust": 161878,
       "Shell": 16987,
       "C": 7378,
       "Python": 3011,
       "Dockerfile": 1142
-    },
-    "LimitCodev": {
-      "Python": 80926,
-      "JavaScript": 5146
     },
     "Mimo-Project-1": {
       "TypeScript": 183184,
