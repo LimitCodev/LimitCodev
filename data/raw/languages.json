@@ -1,5 +1,9 @@
 {
   "per_repo": {
+    "LimitCodev": {
+      "Python": 80926,
+      "JavaScript": 5146
+    },
     "UNACedula": {
       "JavaScript": 67022,
       "HTML": 43601,
@@ -10,10 +14,6 @@
       "TypeScript": 183184,
       "CSS": 25954,
       "HTML": 1379
-    },
-    "LimitCodev": {
-      "Python": 80926,
-      "JavaScript": 5146
     },
     "lanza": {
       "Rust": 161878,
