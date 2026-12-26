@@ -1,9 +1,9 @@
 {
   "per_repo": {
     "lanza": {
-      "Rust": 270905,
-      "Shell": 28510,
-      "C": 7394,
+      "Rust": 538226,
+      "Shell": 47705,
+      "C": 10899,
       "Python": 6021,
       "Dockerfile": 1149
     },
@@ -113,20 +113,20 @@
   },
   "totals": {
     "Dart": 1268693,
+    "Rust": 538226,
     "TypeScript": 447953,
     "HTML": 389868,
     "CSS": 333952,
     "Python": 286481,
     "PHP": 282703,
-    "Rust": 270905,
     "JavaScript": 259966,
+    "Shell": 61926,
     "Kotlin": 57325,
-    "Shell": 42731,
     "TeX": 37265,
     "C++": 25179,
     "CMake": 19744,
     "PLpgSQL": 16160,
-    "C": 8882,
+    "C": 12387,
     "Java": 3246,
     "Dockerfile": 2441,
     "Swift": 2036,
