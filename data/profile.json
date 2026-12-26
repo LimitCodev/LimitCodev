@@ -71,6 +71,48 @@
       "certificate": "https://drive.google.com/file/d/1v3pJnYQ9tnZe4jGnVTnXzSLfXxreu0ho/view"
     },
     {
+      "name": "Consumer credit demand",
+      "subtitle": "Finalist, Data League 2026 (FIEECS, Universidad Nacional de Ingeniería)",
+      "repo": "unac-team-challenges/dl2026-reto2-backend",
+      "role": "Team of 4",
+      "summary": "Model that estimates the share of each customer profile that will receive a consumer loan, and a web app that ranks who to call first.",
+      "facts": [
+        "LightGBM model in Python, validated month by month",
+        "FastAPI service that runs locally",
+        "React and TypeScript call planner that works offline"
+      ],
+      "stack": ["Python", "LightGBM", "FastAPI", "React"],
+      "outcome": "Got through the semifinal and competed in the Grand Final among 6 teams (Dec 2026)."
+    },
+    {
+      "name": "ProofStep",
+      "subtitle": "Submitted to Codegeist 2026 (Atlassian)",
+      "repo": "unac-team-challenges/proofstep",
+      "role": "Open source, MIT",
+      "summary": "Atlassian Forge app that compares two versions of a Jira Automation rule and shows the exact case where they differ, or proves they do the same thing against its model.",
+      "facts": [
+        "Three answers: same result, not the same, can't tell",
+        "Eight fixed checks before a rule is turned on",
+        "Never changes a rule in Jira"
+      ],
+      "stack": ["TypeScript", "Atlassian Forge"],
+      "outcome": "Under evaluation. Page: https://unac-team-challenges.github.io/proofstep/"
+    },
+    {
+      "name": "lsinstalled",
+      "subtitle": "Linux inventory and audit CLI",
+      "repo": "LimitCodev/lanza",
+      "role": "Author, open source, MIT",
+      "summary": "Reports what is installed on a Linux machine, what changed and which files were altered. Built for AI agents and scripts.",
+      "facts": [
+        "One call gives path, package and version for every name",
+        "Only reads files: never runs the programs it describes",
+        "JSON output and exit codes for scripts"
+      ],
+      "stack": ["Rust", "Linux"],
+      "outcome": "First release, 0.1.0, in progress."
+    },
+    {
       "name": "VigiaCallao",
       "subtitle": "Finalist, Reto Callao Tech 2026 · Congress of the Republic of Peru",
       "repo": "LimitCodev/VigiaCallao",
@@ -102,6 +144,7 @@
     }
   ],
   "achievements": [
+    {"title": "Finalist, Data League 2026", "issuer": "FIEECS, Universidad Nacional de Ingeniería", "date": "Dec 2026"},
     { "title": "Finalist (top 10 of 100+ teams), Jump Chile 2026", "issuer": "Centro de Innovación UC Anacleto Angelini", "date": "Nov 2026" },
     { "title": "Global Nominee, NASA Space Apps Challenge 2026", "issuer": "NASA Space Apps Challenge, local event at Universidad Continental", "date": "Nov 2026" },
     { "title": "Galactic Problem Solver", "issuer": "NASA Space Apps Challenge", "date": "Oct 2025" },

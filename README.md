@@ -47,6 +47,45 @@ Climate trends for each region of Peru, built on NASA satellite data and served 
 
 <a href="https://drive.google.com/file/d/1v3pJnYQ9tnZe4jGnVTnXzSLfXxreu0ho/view"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/verified-dark.svg"><img src="assets/verified-light.svg" height="28" alt="Verified: open the Detective del Perú certificate"></picture></a>
 
+### [Consumer credit demand](https://github.com/unac-team-challenges/dl2026-reto2-backend)
+**Finalist, Data League 2026 (FIEECS, Universidad Nacional de Ingeniería)** · Team of 4
+
+Model that estimates the share of each customer profile that will receive a consumer loan, and a web app that ranks who to call first.
+
+- LightGBM model in Python, validated month by month
+- FastAPI service that runs locally
+- React and TypeScript call planner that works offline
+
+`Python` `LightGBM` `FastAPI` `React`
+
+**Outcome:** Got through the semifinal and competed in the Grand Final among 6 teams (Dec 2026).
+
+### [ProofStep](https://github.com/unac-team-challenges/proofstep)
+**Submitted to Codegeist 2026 (Atlassian)** · Open source, MIT
+
+Atlassian Forge app that compares two versions of a Jira Automation rule and shows the exact case where they differ, or proves they do the same thing against its model.
+
+- Three answers: same result, not the same, can't tell
+- Eight fixed checks before a rule is turned on
+- Never changes a rule in Jira
+
+`TypeScript` `Atlassian Forge`
+
+**Outcome:** Under evaluation. Page: https://unac-team-challenges.github.io/proofstep/
+
+### [lsinstalled](https://github.com/LimitCodev/lanza)
+**Linux inventory and audit CLI** · Author, open source, MIT
+
+Reports what is installed on a Linux machine, what changed and which files were altered. Built for AI agents and scripts.
+
+- One call gives path, package and version for every name
+- Only reads files: never runs the programs it describes
+- JSON output and exit codes for scripts
+
+`Rust` `Linux`
+
+**Outcome:** First release, 0.1.0, in progress.
+
 ### [VigiaCallao](https://github.com/LimitCodev/VigiaCallao)
 **Finalist, Reto Callao Tech 2026 · Congress of the Republic of Peru** · Machine learning, team of 3
 
