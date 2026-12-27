@@ -33,7 +33,7 @@ Augmentative and alternative communication (AAC) app for autistic children: pict
 **Outcome:** Only team from Peru among the 10 finalists, Centro de Innovación UC Anacleto Angelini (Nov 2026). Public beta: https://bluetalk-beta.vercel.app
 
 ### [Detective del Perú](https://github.com/unac-team-challenges/nasa-challenge-backend)
-**Global Nominee, NASA Space Apps Challenge 2026** · NASA data pipeline, team of 4
+**1st place in Lima and Global Nominee, NASA Space Apps Challenge 2026** · NASA data pipeline, team of 4
 
 Climate trends for each region of Peru, built on NASA satellite data and served by a read-only API.
 
@@ -43,7 +43,7 @@ Climate trends for each region of Peru, built on NASA satellite data and served 
 
 `Python` `Rust` `NASA POWER` `GPM IMERG`
 
-**Outcome:** Nominated for global judging by the local event at Universidad Continental (Nov 2026). Galactic Problem Solver certificate. Live demo: https://detective-peru.vercel.app
+**Outcome:** First place at the Lima local event, shared, and selected for NASA's global judging (Nov 2026). Galactic Problem Solver certificate. Live demo: https://detective-peru.vercel.app
 
 <a href="https://drive.google.com/file/d/1v3pJnYQ9tnZe4jGnVTnXzSLfXxreu0ho/view"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/verified-dark.svg"><img src="assets/verified-light.svg" height="28" alt="Verified: open the Detective del Perú certificate"></picture></a>
 
@@ -104,10 +104,10 @@ Control centre that watches the Port of Callao with real-time video analytics an
 ### [Chica del Clima](https://github.com/LimitCodev/2025_NASA_Space_Apps_Challenge)
 **NASA Space Apps Challenge 2025** · Backend, team of 4
 
-Air-quality dashboard that turns three official data sources into a risk score for people who are exposed to pollution.
+Hackathon prototype that estimates air risk for vulnerable groups, with live weather and simulated NO2.
 
-- 3 APIs ingested and normalised (NASA TEMPO, OpenAQ, Open-Meteo)
-- Tropospheric NO2, PM2.5 and AQI with 24 h forecasts
+- FastAPI backend with live weather from Open-Meteo
+- Simulated NO2 inspired by NASA's TEMPO mission
 - Vulnerability scoring for at-risk groups by zone
 
 `FastAPI` `JavaScript` `HTML` `CSS`

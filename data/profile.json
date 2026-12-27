@@ -57,7 +57,7 @@
     },
     {
       "name": "Detective del Perú",
-      "subtitle": "Global Nominee, NASA Space Apps Challenge 2026",
+      "subtitle": "1st place in Lima and Global Nominee, NASA Space Apps Challenge 2026",
       "repo": "unac-team-challenges/nasa-challenge-backend",
       "role": "NASA data pipeline, team of 4",
       "summary": "Climate trends for each region of Peru, built on NASA satellite data and served by a read-only API.",
@@ -67,7 +67,7 @@
         "Rain and vegetation grids served by a Rust (Axum) API"
       ],
       "stack": ["Python", "Rust", "NASA POWER", "GPM IMERG"],
-      "outcome": "Nominated for global judging by the local event at Universidad Continental (Nov 2026). Galactic Problem Solver certificate. Live demo: https://detective-peru.vercel.app",
+      "outcome": "First place at the Lima local event, shared, and selected for NASA's global judging (Nov 2026). Galactic Problem Solver certificate. Live demo: https://detective-peru.vercel.app",
       "certificate": "https://drive.google.com/file/d/1v3pJnYQ9tnZe4jGnVTnXzSLfXxreu0ho/view"
     },
     {
@@ -132,10 +132,10 @@
       "subtitle": "NASA Space Apps Challenge 2025",
       "repo": "LimitCodev/2025_NASA_Space_Apps_Challenge",
       "role": "Backend, team of 4",
-      "summary": "Air-quality dashboard that turns three official data sources into a risk score for people who are exposed to pollution.",
+      "summary": "Hackathon prototype that estimates air risk for vulnerable groups, with live weather and simulated NO2.",
       "facts": [
-        "3 APIs ingested and normalised (NASA TEMPO, OpenAQ, Open-Meteo)",
-        "Tropospheric NO2, PM2.5 and AQI with 24 h forecasts",
+        "FastAPI backend with live weather from Open-Meteo",
+        "Simulated NO2 inspired by NASA's TEMPO mission",
         "Vulnerability scoring for at-risk groups by zone"
       ],
       "stack": ["FastAPI", "JavaScript", "HTML", "CSS"],
@@ -146,7 +146,7 @@
   "achievements": [
     {"title": "Finalist, Data League 2026", "issuer": "FIEECS, Universidad Nacional de Ingeniería", "date": "Dec 2026"},
     { "title": "Finalist (top 10 of 100+ teams), Jump Chile 2026", "issuer": "Centro de Innovación UC Anacleto Angelini", "date": "Nov 2026" },
-    { "title": "Global Nominee, NASA Space Apps Challenge 2026", "issuer": "NASA Space Apps Challenge, local event at Universidad Continental", "date": "Nov 2026" },
+    { "title": "1st place in Lima and Global Nominee, NASA Space Apps Challenge 2026", "issuer": "NASA Space Apps Challenge, local event at Universidad Continental", "date": "Nov 2026" },
     { "title": "Galactic Problem Solver", "issuer": "NASA Space Apps Challenge", "date": "Oct 2025" },
     { "title": "Finalist, Reto Callao Tech", "issuer": "Congress of the Republic of Peru (CCIT)", "date": "Jul 2026" },
     { "title": "Participant, Torneo Peruano de Programacion", "issuer": "UPC", "date": "Jul 2025" },
