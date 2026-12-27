@@ -1,20 +1,28 @@
 {
   "per_repo": {
-    "lanza": {
-      "Rust": 538226,
-      "Shell": 47705,
-      "C": 10899,
-      "Python": 6021,
-      "Dockerfile": 1149
+    "LimitCodev.github.io": {
+      "TypeScript": 279215,
+      "TeX": 36698,
+      "CSS": 7334,
+      "HTML": 5273,
+      "Shell": 1292,
+      "JavaScript": 460
     },
-    "LimitCodev": {
-      "Python": 80926,
-      "JavaScript": 5146
+    "lanza": {
+      "Rust": 632599,
+      "Shell": 62538,
+      "Python": 18956,
+      "C": 10899,
+      "Dockerfile": 1813
     },
     "Mimo-Project-1": {
       "TypeScript": 183184,
       "CSS": 25954,
       "HTML": 1379
+    },
+    "LimitCodev": {
+      "Python": 80926,
+      "JavaScript": 5146
     },
     "UNACedula": {
       "JavaScript": 67022,
@@ -30,14 +38,6 @@
       "Shell": 12929,
       "Java": 3246,
       "CSS": 510
-    },
-    "LimitCodev.github.io": {
-      "TypeScript": 264769,
-      "TeX": 37265,
-      "CSS": 7334,
-      "HTML": 5135,
-      "Shell": 1292,
-      "JavaScript": 460
     },
     "EncuentraME": {
       "PHP": 59532,
@@ -113,22 +113,22 @@
   },
   "totals": {
     "Dart": 1268693,
-    "Rust": 538226,
-    "TypeScript": 447953,
-    "HTML": 389868,
+    "Rust": 632599,
+    "TypeScript": 462399,
+    "HTML": 390006,
     "CSS": 333952,
-    "Python": 286481,
+    "Python": 299416,
     "PHP": 282703,
     "JavaScript": 259966,
-    "Shell": 61926,
+    "Shell": 76759,
     "Kotlin": 57325,
-    "TeX": 37265,
+    "TeX": 36698,
     "C++": 25179,
     "CMake": 19744,
     "PLpgSQL": 16160,
     "C": 12387,
     "Java": 3246,
-    "Dockerfile": 2441,
+    "Dockerfile": 3105,
     "Swift": 2036,
     "Hack": 1464,
     "Objective-C": 38
