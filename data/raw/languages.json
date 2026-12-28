@@ -1,5 +1,18 @@
 {
   "per_repo": {
+    "lanza": {
+      "Rust": 826073,
+      "Shell": 82982,
+      "Python": 20196,
+      "C": 10899,
+      "Dockerfile": 1813
+    },
+    "2025_NASA_Space_Apps_Challenge": {
+      "JavaScript": 24756,
+      "Python": 20202,
+      "CSS": 8414,
+      "HTML": 5459
+    },
     "LimitCodev.github.io": {
       "TypeScript": 279215,
       "TeX": 36698,
@@ -8,21 +21,14 @@
       "Shell": 1292,
       "JavaScript": 460
     },
-    "lanza": {
-      "Rust": 632599,
-      "Shell": 62538,
-      "Python": 18956,
-      "C": 10899,
-      "Dockerfile": 1813
+    "LimitCodev": {
+      "Python": 80926,
+      "JavaScript": 5146
     },
     "Mimo-Project-1": {
       "TypeScript": 183184,
       "CSS": 25954,
       "HTML": 1379
-    },
-    "LimitCodev": {
-      "Python": 80926,
-      "JavaScript": 5146
     },
     "UNACedula": {
       "JavaScript": 67022,
@@ -44,12 +50,6 @@
       "JavaScript": 24531,
       "CSS": 19870,
       "Hack": 360
-    },
-    "2025_NASA_Space_Apps_Challenge": {
-      "JavaScript": 24756,
-      "Python": 20202,
-      "CSS": 8414,
-      "HTML": 5459
     },
     "HACK-CIS_UNI_2025-IEEE_CIS_UNI": {
       "Python": 84025,
@@ -113,14 +113,14 @@
   },
   "totals": {
     "Dart": 1268693,
-    "Rust": 632599,
+    "Rust": 826073,
     "TypeScript": 462399,
     "HTML": 390006,
     "CSS": 333952,
-    "Python": 299416,
+    "Python": 300656,
     "PHP": 282703,
     "JavaScript": 259966,
-    "Shell": 76759,
+    "Shell": 97203,
     "Kotlin": 57325,
     "TeX": 36698,
     "C++": 25179,
