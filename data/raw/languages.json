@@ -1,11 +1,29 @@
 {
   "per_repo": {
-    "lanza": {
-      "Rust": 826073,
-      "Shell": 82982,
-      "Python": 20196,
-      "C": 10899,
-      "Dockerfile": 1813
+    "lsinstalled": {
+      "Rust": 988858,
+      "Shell": 136066,
+      "HTML": 120675,
+      "JavaScript": 44391,
+      "Python": 34771,
+      "CSS": 27412,
+      "C": 12554,
+      "Dockerfile": 1983
+    },
+    "VigiaCallao": {
+      "Dart": 104971,
+      "Python": 35427,
+      "C++": 25179,
+      "CMake": 19744,
+      "Swift": 2036,
+      "HTML": 1529,
+      "C": 1488,
+      "Kotlin": 126,
+      "Objective-C": 38
+    },
+    "LimitCodev": {
+      "Python": 80926,
+      "JavaScript": 5146
     },
     "2025_NASA_Space_Apps_Challenge": {
       "JavaScript": 24756,
@@ -20,10 +38,6 @@
       "HTML": 5273,
       "Shell": 1292,
       "JavaScript": 460
-    },
-    "LimitCodev": {
-      "Python": 80926,
-      "JavaScript": 5146
     },
     "Mimo-Project-1": {
       "TypeScript": 183184,
@@ -76,17 +90,6 @@
       "JavaScript": 52333,
       "Hack": 735
     },
-    "VigiaCallao": {
-      "Dart": 104971,
-      "Python": 35427,
-      "C++": 25179,
-      "CMake": 19744,
-      "Swift": 2036,
-      "HTML": 1529,
-      "C": 1488,
-      "Kotlin": 126,
-      "Objective-C": 38
-    },
     "bluetalk-ruleta": {
       "HTML": 95559,
       "JavaScript": 11768
@@ -113,22 +116,22 @@
   },
   "totals": {
     "Dart": 1268693,
-    "Rust": 826073,
+    "Rust": 988858,
+    "HTML": 510681,
     "TypeScript": 462399,
-    "HTML": 390006,
-    "CSS": 333952,
-    "Python": 300656,
+    "CSS": 361364,
+    "Python": 315231,
+    "JavaScript": 304357,
     "PHP": 282703,
-    "JavaScript": 259966,
-    "Shell": 97203,
+    "Shell": 150287,
     "Kotlin": 57325,
     "TeX": 36698,
     "C++": 25179,
     "CMake": 19744,
     "PLpgSQL": 16160,
-    "C": 12387,
+    "C": 14042,
+    "Dockerfile": 3275,
     "Java": 3246,
-    "Dockerfile": 3105,
     "Swift": 2036,
     "Hack": 1464,
     "Objective-C": 38
