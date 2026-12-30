@@ -1,5 +1,9 @@
 {
   "per_repo": {
+    "LimitCodev": {
+      "Python": 80926,
+      "JavaScript": 5146
+    },
     "lsinstalled": {
       "Rust": 988858,
       "Shell": 136066,
@@ -20,10 +24,6 @@
       "C": 1488,
       "Kotlin": 126,
       "Objective-C": 38
-    },
-    "LimitCodev": {
-      "Python": 80926,
-      "JavaScript": 5146
     },
     "2025_NASA_Space_Apps_Challenge": {
       "JavaScript": 24756,
